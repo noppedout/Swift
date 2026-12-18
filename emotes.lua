@@ -1,6 +1,5 @@
 --keybind to open is comma
 --made by Gi#7331
-return'I will change this later to somerthing else!'
 local IsStudio = false
 
 local ContextActionService = game:GetService("ContextActionService")
